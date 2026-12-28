@@ -1,0 +1,247 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BG0000000000000000000002 /* BudzikGrafikApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000001 /* BudzikGrafikApp.swift */; };
+		BG0000000000000000000004 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000003 /* Models.swift */; };
+		BG0000000000000000000006 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000005 /* Store.swift */; };
+		BG0000000000000000000008 /* AlarmService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000007 /* AlarmService.swift */; };
+		BG000000000000000000000A /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000009 /* OCRService.swift */; };
+		BG000000000000000000000C /* ScheduleParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG000000000000000000000B /* ScheduleParser.swift */; };
+		BG000000000000000000000E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG000000000000000000000D /* ContentView.swift */; };
+		BG0000000000000000000010 /* AlarmListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG000000000000000000000F /* AlarmListView.swift */; };
+		BG0000000000000000000012 /* AlarmEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000011 /* AlarmEditView.swift */; };
+		BG0000000000000000000014 /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000013 /* CalendarView.swift */; };
+		BG0000000000000000000016 /* ImportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000015 /* ImportView.swift */; };
+		BG0000000000000000000018 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000017 /* SettingsView.swift */; };
+		BG000000000000000000001A /* BudzikMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000019 /* BudzikMetadata.swift */; };
+		BG000000000000000000001C /* BudzikGrafikWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG000000000000000000001B /* BudzikGrafikWidgetBundle.swift */; };
+		BG000000000000000000001E /* BudzikLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG000000000000000000001D /* BudzikLiveActivity.swift */; };
+		BG000000000000000000001F /* BudzikMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000019 /* BudzikMetadata.swift */; };
+		BG0000000000000000000021 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000020 /* Assets.xcassets */; };
+		BG0000000000000000000026 /* BudzikGrafikWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = BG0000000000000000000025 /* BudzikGrafikWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BG000000000000000000003D /* PBXContainerItemProxy */ = {isa = PBXContainerItemProxy; containerPortal = BG0000000000000000000041 /* Project object */; proxyType = 1; remoteGlobalIDString = BG000000000000000000003F; remoteInfo = BudzikGrafikWidget; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BG0000000000000000000030 /* Embed App Extensions */ = {isa = PBXCopyFilesBuildPhase; buildActionMask = 2147483647; dstPath = ""; dstSubfolderSpec = 13; files = (BG0000000000000000000026 /* BudzikGrafikWidget.appex in Embed App Extensions */, ); name = "Embed App Extensions"; runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		BG0000000000000000000001 /* BudzikGrafikApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/BudzikGrafikApp.swift; sourceTree = "<group>"; };
+		BG0000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Models.swift; sourceTree = "<group>"; };
+		BG0000000000000000000005 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Store.swift; sourceTree = "<group>"; };
+		BG0000000000000000000007 /* AlarmService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/AlarmService.swift; sourceTree = "<group>"; };
+		BG0000000000000000000009 /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/OCRService.swift; sourceTree = "<group>"; };
+		BG000000000000000000000B /* ScheduleParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/ScheduleParser.swift; sourceTree = "<group>"; };
+		BG000000000000000000000D /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/ContentView.swift; sourceTree = "<group>"; };
+		BG000000000000000000000F /* AlarmListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/AlarmListView.swift; sourceTree = "<group>"; };
+		BG0000000000000000000011 /* AlarmEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/AlarmEditView.swift; sourceTree = "<group>"; };
+		BG0000000000000000000013 /* CalendarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/CalendarView.swift; sourceTree = "<group>"; };
+		BG0000000000000000000015 /* ImportView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/ImportView.swift; sourceTree = "<group>"; };
+		BG0000000000000000000017 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafik/Views/SettingsView.swift; sourceTree = "<group>"; };
+		BG0000000000000000000019 /* BudzikMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shared/BudzikMetadata.swift; sourceTree = "<group>"; };
+		BG000000000000000000001B /* BudzikGrafikWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafikWidget/BudzikGrafikWidgetBundle.swift; sourceTree = "<group>"; };
+		BG000000000000000000001D /* BudzikLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudzikGrafikWidget/BudzikLiveActivity.swift; sourceTree = "<group>"; };
+		BG0000000000000000000020 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = BudzikGrafik/Assets.xcassets; sourceTree = "<group>"; };
+		BG0000000000000000000022 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = BudzikGrafik/Info.plist; sourceTree = "<group>"; };
+		BG0000000000000000000023 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = BudzikGrafikWidget/Info.plist; sourceTree = "<group>"; };
+		BG0000000000000000000024 /* BudzikGrafik.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BudzikGrafik.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BG0000000000000000000025 /* BudzikGrafikWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = BudzikGrafikWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BG000000000000000000002E /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		BG0000000000000000000032 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BG0000000000000000000027 /* Views */ = {isa = PBXGroup; children = (BG000000000000000000000D, BG000000000000000000000F, BG0000000000000000000011, BG0000000000000000000013, BG0000000000000000000015, BG0000000000000000000017, ); name = Views; sourceTree = "<group>"; };
+		BG0000000000000000000028 /* BudzikGrafik */ = {isa = PBXGroup; children = (BG0000000000000000000001, BG0000000000000000000003, BG0000000000000000000005, BG0000000000000000000007, BG0000000000000000000009, BG000000000000000000000B, BG0000000000000000000027, BG0000000000000000000020, BG0000000000000000000022, ); name = BudzikGrafik; sourceTree = "<group>"; };
+		BG0000000000000000000029 /* BudzikGrafikWidget */ = {isa = PBXGroup; children = (BG000000000000000000001B, BG000000000000000000001D, BG0000000000000000000023, ); name = BudzikGrafikWidget; sourceTree = "<group>"; };
+		BG000000000000000000002A /* Shared */ = {isa = PBXGroup; children = (BG0000000000000000000019, ); name = Shared; sourceTree = "<group>"; };
+		BG000000000000000000002B /* Products */ = {isa = PBXGroup; children = (BG0000000000000000000024, BG0000000000000000000025, ); name = Products; sourceTree = "<group>"; };
+		BG000000000000000000002C /* Main */ = {isa = PBXGroup; children = (BG0000000000000000000028, BG0000000000000000000029, BG000000000000000000002A, BG000000000000000000002B, ); name = Main; sourceTree = "<group>"; };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BG000000000000000000003F /* BudzikGrafikWidget */ = {isa = PBXNativeTarget; buildConfigurationList = BG000000000000000000003C; buildPhases = (BG0000000000000000000031, BG0000000000000000000032, BG0000000000000000000033, ); buildRules = (); dependencies = (); name = BudzikGrafikWidget; productName = BudzikGrafikWidget; productReference = BG0000000000000000000025 /* BudzikGrafikWidget.appex */; productType = "com.apple.product-type.app-extension"; };
+		BG0000000000000000000040 /* BudzikGrafik */ = {isa = PBXNativeTarget; buildConfigurationList = BG0000000000000000000039; buildPhases = (BG000000000000000000002D, BG000000000000000000002E, BG000000000000000000002F, BG0000000000000000000030, ); buildRules = (); dependencies = (BG000000000000000000003E, ); name = BudzikGrafik; productName = BudzikGrafik; productReference = BG0000000000000000000024 /* BudzikGrafik.app */; productType = "com.apple.product-type.application"; };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BG0000000000000000000041 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					BG0000000000000000000040 = {CreatedOnToolsVersion = 26.0; };
+					BG000000000000000000003F = {CreatedOnToolsVersion = 26.0; };
+				};
+			};
+			buildConfigurationList = BG0000000000000000000036;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = pl;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, pl, Base, );
+			mainGroup = BG000000000000000000002C;
+			productRefGroup = BG000000000000000000002B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (BG0000000000000000000040 /* BudzikGrafik */, BG000000000000000000003F /* BudzikGrafikWidget */, );
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BG000000000000000000002F /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BG0000000000000000000021,); runOnlyForDeploymentPostprocessing = 0; };
+		BG0000000000000000000033 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BG000000000000000000002D /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BG0000000000000000000002, BG0000000000000000000004, BG0000000000000000000006, BG0000000000000000000008, BG000000000000000000000A, BG000000000000000000000C, BG000000000000000000000E, BG0000000000000000000010, BG0000000000000000000012, BG0000000000000000000014, BG0000000000000000000016, BG0000000000000000000018, BG000000000000000000001A,); runOnlyForDeploymentPostprocessing = 0; };
+		BG0000000000000000000031 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BG000000000000000000001C, BG000000000000000000001E, BG000000000000000000001F,); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BG000000000000000000003E /* PBXTargetDependency */ = {isa = PBXTargetDependency; target = BG000000000000000000003F /* BudzikGrafikWidget */; targetProxy = BG000000000000000000003D; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BG0000000000000000000034 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				SWIFT_OPTIMIZATION_LEVEL = -Onone;
+			};
+			name = Debug;
+		};
+		BG0000000000000000000035 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				DEBUG_INFORMATION_FORMAT = dwarf-with-dsym;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		BG0000000000000000000037 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudzikGrafik/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.oskar.budzikgrafik;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BG0000000000000000000038 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudzikGrafik/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.oskar.budzikgrafik;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		BG000000000000000000003A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudzikGrafikWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.oskar.budzikgrafik.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BG000000000000000000003B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = BudzikGrafikWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = pl.oskar.budzikgrafik.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BG0000000000000000000036 /* Build configuration list for PBXProject */ = {isa = XCConfigurationList; buildConfigurations = (BG0000000000000000000034, BG0000000000000000000035, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BG0000000000000000000039 /* Build configuration list for PBXNativeTarget BudzikGrafik */ = {isa = XCConfigurationList; buildConfigurations = (BG0000000000000000000037, BG0000000000000000000038, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BG000000000000000000003C /* Build configuration list for PBXNativeTarget BudzikGrafikWidget */ = {isa = XCConfigurationList; buildConfigurations = (BG000000000000000000003A, BG000000000000000000003B, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = BG0000000000000000000041 /* Project object */;
+}
