@@ -1,0 +1,59 @@
+name: Buduj niepodpisany IPA (SideStore)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build-unsigned-ipa:
+    runs-on: macos-latest
+    steps:
+      - name: Pobierz kod
+        uses: actions/checkout@v4
+
+      - name: Wybierz Xcode 26
+        run: |
+          XCODE=$(ls -d /Applications/Xcode_26*.app /Applications/Xcode.app 2>/dev/null | sort -V | tail -n 1)
+          echo "Wybrano: $XCODE"
+          sudo xcode-select -s "$XCODE/Contents/Developer"
+          xcodebuild -version
+
+      - name: Odtwórz ikonę aplikacji z base64
+        run: |
+          ICON=BudzikGrafik/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+          if [ ! -f "$ICON" ]; then
+            base64 -D -i "$ICON.b64" -o "$ICON"
+          fi
+          ls -lh "$ICON"
+
+      - name: Zbuduj aplikację bez podpisu
+        run: |
+          xcodebuild \
+            -project BudzikGrafik.xcodeproj \
+            -scheme BudzikGrafik \
+            -configuration Release \
+            -destination 'generic/platform=iOS' \
+            -derivedDataPath build/DerivedData \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }} \
+            build
+
+      - name: Spakuj niepodpisany .ipa
+        run: |
+          APP=$(find build/DerivedData/Build/Products/Release-iphoneos -maxdepth 1 -name '*.app' | head -n 1)
+          echo "Aplikacja: $APP"
+          test -n "$APP"
+          rm -rf build/Payload budzik-grafik-unsigned.ipa
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/
+          cd build && zip -qry ../budzik-grafik-unsigned.ipa Payload
+          ls -lh ../budzik-grafik-unsigned.ipa
+
+      - name: Wystaw .ipa jako artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: budzik-grafik-unsigned-ipa
+          path: budzik-grafik-unsigned.ipa
+          retention-days: 30
